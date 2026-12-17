@@ -136,7 +136,7 @@
 
       var esCorrecta = letra === letraCorrecta;
       var esElegida = letra === letraElegida;
-      if (esCorrecta) boton.classList.add("is-correct");
+      if (letraElegida && esCorrecta) boton.classList.add("is-correct");
       if (esElegida && !esCorrecta) boton.classList.add("is-wrong");
       if (esElegida) boton.classList.add("is-selected");
 
